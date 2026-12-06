@@ -1,4 +1,4 @@
 URL: https://bekshh.freedev.app/
-Commit: pending final release
+Commit: v1.0
 Test credentials: not required
 Known limitations: long Russian heading wraps mid-word on desktop. Hosted mobile test reported successful on iPhone 11 / Safari.
