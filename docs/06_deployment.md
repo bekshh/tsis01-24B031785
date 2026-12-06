@@ -1,6 +1,2 @@
-# Release status
-Prepared locally. Public URL, release tag, final SHA, hosted screenshots, actual launch date and mobile/desktop verification are pending.
-1. Upload only the contents of src to the InfinityFree htdocs directory on a free HTTPS subdomain.
-2. Open the public URL from desktop and phone. Switch through kk, ru and en. Open the course records and GitHub contact. Capture results.
-3. Ask another person to repeat the task. Log date, device, feedback and fixes.
-4. Update submission.json, demo link, evidence and report. Commit changes, tag the final commit v1.0 and enter its full SHA into Microsoft Forms.
+# InfinityFree launch
+On 6 December 2026 the author uploaded the three HTML pages and stylesheet to htdocs. The public site address is https://bekshh.freedev.app/. At 23:12 Kazakhstan time the author shared a desktop browser screenshot of https://bekshh.freedev.app/ru.html showing the styled Russian introduction, education and navigation. The heading wraps inside the Russian word at the captured viewport. The screenshot confirms the Russian page; the root URL, switching languages, mobile layout and independent user test still need verification.

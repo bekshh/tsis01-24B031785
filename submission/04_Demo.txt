@@ -1,4 +1,4 @@
-URL: pending InfinityFree deployment
+URL: https://bekshh.freedev.app/
 Commit: pending final release
 Test credentials: not required
-Known limitations: local HTTP and HTML checks only; hosted and human tests pending.
+Known limitations: Russian desktop view observed; other hosted language, navigation and mobile checks pending.

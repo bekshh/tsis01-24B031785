@@ -2,7 +2,7 @@
   "student_id": "24B031785",
   "full_name": "Zhilkibayev Bexultan",
   "group": "Thu, 14 - 17",
-  "site_url": "",
+  "site_url": "https://bekshh.freedev.app/",
   "repo_url": "https://github.com/bekshh/tsis01-24B031785",
   "release_tag": "v1.0",
   "vibe_platform": "OpenAI Codex in ChatGPT",
@@ -14,6 +14,6 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Local prototype; hosted browser checks and human testing pending."
+    "Hosted Russian desktop view observed. Mobile, other hosted languages and peer feedback pending."
   ]
 }
