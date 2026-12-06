@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/bekshh/tsis01-24B031785
+Vibe platform: OpenAI Codex in ChatGPT
+Public project URL: pending; this conversation is private.

@@ -1,12 +1,2 @@
-# Supervision checkpoints
-
-## 01 Requirements
-
-## 02 Design
-
-## 03 Prototype
-
-## 04 Quality
-
-## 05 Launch
-
+# Teacher supervision
+No teacher feedback was supplied for requirements, design, prototype, quality or launch. Record the actual dates and decisions if and when confirmed. Local engineering milestones are not teacher approvals.

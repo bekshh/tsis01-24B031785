@@ -1,11 +1,11 @@
 {
-  "student_id": "",
+  "student_id": "24B031785",
   "full_name": "",
   "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "site_url": "",
+  "repo_url": "https://github.com/bekshh/tsis01-24B031785",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "OpenAI Codex in ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,7 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Local prototype; hosted browser checks and human testing pending."
+  ]
 }

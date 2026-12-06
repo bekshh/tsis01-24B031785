@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: pending InfinityFree deployment
+Commit: pending final release
+Test credentials: not required
+Known limitations: local HTTP and HTML checks only; hosted and human tests pending.

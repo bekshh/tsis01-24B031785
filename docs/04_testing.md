@@ -1,10 +1,2 @@
-# Testing, security and quality
-
-## Automated checks
-
-## Manual user testing
-
-## Defects and corrections
-
-## HTTPS, input validation, secrets, authentication, failure handling, backup
-
+# Test evidence
+39 local HTTP/HTML assertions cover three languages. Reproduce with python tools/check_source.py (lxml required). docs/tests.csv contains observed values. These checks validate document structure, not rendered interaction. The browser runner tools/check.py was attempted, but the Chromium launcher could not find the executable. Browser layouts, a second browser, hosted HTTPS, keyboard interaction and a separate person's feedback remain open. The portfolio has no input forms or authentication. The repository history backs up the source.
