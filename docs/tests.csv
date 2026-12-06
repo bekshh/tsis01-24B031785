@@ -38,3 +38,4 @@ T-36,AC-08,local HTTP and HTML,en: Find a substantive privacy statement,True,Tru
 T-37,,local HTTP and HTML,en: Fetch shared stylesheet,200,200,PASS,2026-12-06,tools/check_source.py,
 T-38,,local HTTP and HTML,en: Verify charset declaration,['utf-8'],['utf-8'],PASS,2026-12-06,tools/check_source.py,
 T-39,,local HTTP and HTML,en: Verify viewport declaration,True,True,PASS,2026-12-06,tools/check_source.py,
+T-40,AC-01,hosted mobile manual,Open the public portfolio on iPhone 11 in Safari,Kazakh introduction and language links are readable,"Screenshot shows the Kazakh introduction, language controls and stacked contents; tester reported success",PASS,2026-12-06,docs/evidence/iphone11-safari.jpg,
