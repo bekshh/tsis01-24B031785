@@ -1,0 +1,3 @@
+# Requirements and iterations
+Prospective collaborators need a concise account of the student's education, direction, and a working example they can inspect. Russian, Kazakh and English readers should reach equivalent information. Scope is a public, static portfolio. Exclusions include accounts, tracking, backend storage and private contact details. Risks include invented experience, inconsistent translations, and incorrect relative links after upload.
+Iteration 1 (high priority): author-approved biography, eight sections, language navigation and mobile layout. Iteration 2: interactive project, keyboard accessibility, browser tests and launch checks. See requirements.csv for the prioritized backlog. Teacher feedback is recorded separately when available.

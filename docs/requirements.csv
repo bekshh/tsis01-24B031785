@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Read author introduction,high,1
+FR-02,FR,,Read education history,high,1
+FR-03,FR,,Navigate to eight topics,high,1
+FR-04,FR,,Switch between three languages,high,1
+FR-05,FR,,Visit public contact profile,high,1
+FR-06,FR,,Try the interactive project,high,2
+FR-07,FR,,Read career plans,high,1
+FR-08,FR,,Read privacy statement,high,1
+NFR-01,NFR,,Fit a 375px screen,high,2
+NFR-02,NFR,,Support keyboard navigation,high,2
+NFR-03,NFR,,Avoid collecting visitor data,high,2
+NFR-04,NFR,,Avoid remote scripts and dependencies,high,2
+NFR-05,NFR,,Load the core content without JavaScript,high,2
+NFR-06,NFR,,Keep site assets under 100 KB per language entry,high,2
+NFR-07,NFR,,Use one shared stylesheet for maintainability,high,2
+US-01,US,FR-01,As a visitor I want to read author introduction,high,1
+AC-01,AC,US-01,"Given an open portfolio, When I use the feature to read author introduction, Then the introduction is visible",high,1
+US-02,US,FR-02,As a visitor I want to read education history,high,1
+AC-02,AC,US-02,"Given an open portfolio, When I use the feature to read education history, Then KBTU and the previous school are visible",high,1
+US-03,US,FR-03,As a visitor I want to navigate to eight topics,high,1
+AC-03,AC,US-03,"Given an open portfolio, When I use the feature to navigate to eight topics, Then each topic link reaches its section",high,1
+US-04,US,FR-04,As a visitor I want to switch between three languages,high,1
+AC-04,AC,US-04,"Given an open portfolio, When I use the feature to switch between three languages, Then the chosen language opens and matches html lang",high,1
+US-05,US,FR-05,As a visitor I want to visit public contact profile,high,1
+AC-05,AC,US-05,"Given an open portfolio, When I use the feature to visit public contact profile, Then the link targets the named GitHub profile",high,1
+US-06,US,FR-06,As a visitor I want to try the interactive project,high,2
+AC-06,AC,US-06,"Given an open portfolio, When I use the feature to try the interactive project, Then the selected entity displays its description",high,2
+US-07,US,FR-07,As a visitor I want to read career plans,high,1
+AC-07,AC,US-07,"Given an open portfolio, When I use the feature to read career plans, Then the AI engineering goal is visible",high,1
+US-08,US,FR-08,As a visitor I want to read privacy statement,high,1
+AC-08,AC,US-08,"Given an open portfolio, When I use the feature to read privacy statement, Then the privacy statement is visible",high,1

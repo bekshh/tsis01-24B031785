@@ -1,0 +1,6 @@
+@startuml
+[Browser] --> [Localized HTML]
+[Localized HTML] --> [Shared stylesheet]
+[Localized HTML] --> [Native details controls]
+[Localized HTML] --> [Public GitHub profile]
+@enduml

@@ -1,0 +1,3 @@
+# Content inventory
+Public in kk, ru and en: author-supplied handle, university, major, previous school, city, career goal and profile link. The learning portfolio and interactive project describe the artifact built here. No claims of certificates, prior projects or employment are included without confirmation.
+Private/omitted: phone, grades, home address, private images and credentials. The contact is a public profile. No people are pictured. Recheck translations for invented qualifications or gender assumptions. External profile information follows GitHub's privacy settings. Keep account credentials outside all project files.

@@ -1,0 +1,2 @@
+# Design
+The same one-page structure is generated in three static HTML documents. The language links load the corresponding file without a runtime dependency. This supports no-script readers but requires synchronizing three files. A native details element represents each database entity: it supports keyboard controls at the cost of a simpler visual interaction. No server-side storage is necessary. All navigation uses fragment links; external contact uses HTTPS. Editable diagrams describe the delivery architecture, user interaction, information hierarchy and layouts.

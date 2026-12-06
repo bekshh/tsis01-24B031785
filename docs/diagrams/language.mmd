@@ -1,0 +1,7 @@
+sequenceDiagram
+ participant V as Visitor
+ participant P as Portfolio
+ participant H as Static host
+ V->>P: Choose language
+ P->>H: Request translated HTML
+ H-->>V: Document with matching language and navigation
